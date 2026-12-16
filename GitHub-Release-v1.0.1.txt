@@ -1,0 +1,16 @@
+Tag: v1.0.1
+Release title: PriceLookup Updater 1.0.1
+Attach: PriceLookupUpdater-1.0.1.zip
+
+Release description (paste this in):
+
+Hourly WoW Forever auction house prices for PriceLookup, no scanning needed.
+
+Download PriceLookupUpdater-1.0.1.zip below, extract it, run Setup.bat and pick your region, realm type and faction. Full steps are on the main page.
+
+Fixed
+- Windows no longer shows a script error when the hourly download runs.
+- Setup no longer stops partway with "Cannot find an overload for Contains" or "The path is not of a legal form".
+
+Improved
+- You can type answers as names as well as numbers during setup (EU, pve, horde).
