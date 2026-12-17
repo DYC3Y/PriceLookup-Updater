@@ -1,0 +1,12 @@
+Tag: v1.0.2
+Release title: PriceLookup Updater 1.0.2
+Attach: PriceLookupUpdater-1.0.2.zip
+
+Release description (paste this in):
+
+Hourly WoW Forever auction house prices for PriceLookup, no scanning needed.
+
+Download PriceLookupUpdater-1.0.2.zip below, extract it, run Setup.bat and pick your region, realm type and faction. Full steps are on the main page.
+
+Improved
+- Prices are fresher. The hourly download now runs 10 to 20 minutes past the hour, just after Umbral Market publishes its new snapshot. Before, it could run at any minute, so prices could be almost an hour behind. Already set up? Run Setup.bat again to switch over.

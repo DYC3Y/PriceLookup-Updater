@@ -20,7 +20,7 @@ WoW addons can't use the internet, and they can only read their files when the g
 2. Right-click the downloaded zip > **Properties** > tick **Unblock** > **OK**. Then extract it anywhere.
 3. Double-click **`Setup.bat`**. If Windows says it protected your PC, click **More info** > **Run anyway**.
 4. Answer three questions: **region** (EU / US), **realm type** (PvE, PvP, RP...) and **auction house** (Alliance, Horde or Blackwater).
-5. It downloads the first prices straight away and then runs **every hour** by itself, hidden, with no window over your game.
+5. It downloads the first prices straight away and then runs **every hour** by itself (10 to 20 minutes past, just after Umbral Market's new snapshot), hidden, with no window over your game.
 6. In game, type `/reload`. The bottom of the PriceLookup window now shows **Umbral Market** and the time of the prices.
 
 You can delete the extracted folder afterwards. The updater keeps its own copy in `%LOCALAPPDATA%\PriceLookup Updater`.
@@ -50,6 +50,7 @@ Nothing to do. When newer prices are waiting, PriceLookup's **Reload** button tu
 
 ## Troubleshooting
 
+- **Prices are always nearly an hour behind:** you set up with 1.0.1 or older, which could pick any minute of the hour. Run `Setup.bat` again.
 - **Prices in game don't update:** run `Status.bat`. If the last download is recent, `/reload` in game. If the hourly task is missing, run `Setup.bat` again.
 - **"Can't save files in ...":** right-click `Setup.bat` > **Run as administrator**.
 - **After a PriceLookup update** the prices file is reset to empty. The next hourly run fills it again, or run `Update now.bat`.

@@ -21,7 +21,7 @@ Your own scans still win whenever they're newer. Nothing is installed apart from
    - Region: EU or US (also KR / TW).
    - Realm type: the type of realm your character plays on (PvE, PvP, RP...).
    - Auction house: Alliance, Horde or Blackwater.
-5. It downloads the first batch straight away and schedules itself to run every hour (and when you sign in to Windows).
+5. It downloads the first batch straight away and schedules itself to run every hour, 10 to 20 minutes past (just after Umbral Market's new hourly snapshot), and when you sign in to Windows.
 6. In game: /reload. You'll see "Umbral Market HH:MM" at the bottom of the PriceLookup window.
 
 You can delete the extracted folder afterwards. The updater keeps its own copy in %LOCALAPPDATA%\PriceLookup Updater.
@@ -41,6 +41,7 @@ You can delete the extracted folder afterwards. The updater keeps its own copy i
 The updater fetches one auction house: the region, realm type and faction you picked. PriceLookup only uses those prices on characters of the matching faction (Blackwater prices are used on every character). If you play both factions, pick the one you trade on most.
 
 ## Troubleshooting
+- Prices in game are always nearly an hour behind: you set up with version 1.0.1 or older, which could pick any minute of the hour. Run Setup.bat again to move the download to just after each new snapshot.
 - Prices in game never update: run Status.bat. If the last snapshot is recent, just /reload in game. If the hourly task is missing, run Setup.bat again.
 - "Can't save files in ...": run Setup.bat by right-clicking it > Run as administrator.
 - After a PriceLookup update through CurseForge, UmbralData.lua is reset to empty. The next hourly run refills it (or run Update now.bat).

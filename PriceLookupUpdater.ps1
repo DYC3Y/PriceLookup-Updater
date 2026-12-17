@@ -19,7 +19,7 @@
 param([switch]$Setup, [switch]$Uninstall, [switch]$Status, [switch]$Quiet)
 
 $ErrorActionPreference = 'Stop'
-$Version    = '1.0.1'
+$Version    = '1.0.2'
 $Api        = 'https://umbralmarket.com/api/forever/v1'
 $SiteUrl    = 'https://umbralmarket.com/forever'
 $UserAgent  = "PriceLookup-Updater/$Version (WoW Forever addon PriceLookup by DYC3)"
@@ -281,7 +281,9 @@ function Ask-Choice([string]$prompt, [int]$count, [string[]]$names = @()) {
 
 function Register-HourlyTask {
   $self = Join-Path $AppDir 'PriceLookupUpdater.ps1'
-  $minute = Get-Random -Minimum 5 -Maximum 55    # spreads users across the hour, gentle on Umbral Market
+  # Umbral Market publishes a new snapshot on the hour: download it 10-20 minutes later, so prices are
+  # at most ~20 minutes behind it. The random minute still spreads users out, gentle on Umbral Market.
+  $minute = Get-Random -Minimum 10 -Maximum 21
   $now = Get-Date
   $start = $now.Date.AddHours($now.Hour).AddMinutes($minute)
   if ($start -lt $now) { $start = $start.AddHours(1) }
